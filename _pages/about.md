@@ -19,9 +19,11 @@ MathJax = {
 
 ## About me
 
-I am Lin Chen (Chinese name: 陈霖, English name: Charlie) at the Master of Applied Statistics program in Fudan University. Currently, I'm a research assistant in Prof. [Zhouhan Lin](https://hantek.github.io/)'s group at Shanghai Jiao Tong University and an intern in Dr. [Wenqi Shao](https://wqshao126.github.io/) and Prof. [Xia Hu](https://cs.rice.edu/~xh37/index.html)'s group at Shanghai AI Laboratory. I just received my bachelor's degree in Statistics at School of Mathematical Sciences, Shanghai Jiao Tong University, where I work closely with Prof. [Samuel Drapeau](https://www.samuel-drapeau.info/) and Prof. [Yiqing Lin](https://scholar.google.com/citations?user=WcZ2pd0AAAAJ&hl=fr). I also collaborate closely with Prof. [Mathieu Laurière](https://mlauriere.github.io/) at NYU Shanghai. Previously, I've also interned in Dr. [Jie Fu](https://bigaidream.github.io/)'s group.
+Hi, I'm Lin Chen (陈霖; you can also call me Charlie), an incoming Ph.D. student at the College of AI, Tsinghua University, advised by Prof. [Alex Lamb](https://sites.google.com/view/alexmlamb/home). I am currently pursuing my M.S. in Applied Statistics at Fudan University.
 
-I am seeking **PhD** opportunities for **Fall 2027** and **summer research internship** opportunities for **Summer 2026**. My research interests include GFlowNets, Reinforcement Learning, LLM post-training, safety and fingerprinting. I'm also quite interested in [AI for music](#misc). If you think my background matches your group, please contact me via this [email address](charliecl0526@gmail.com).
+I received my B.S. in Statistics from the School of Mathematical Sciences at Shanghai Jiao Tong University, where I have been fortunate to serve as a research assistant in Prof. [Zhouhan Lin](https://hantek.github.io/)'s group and work closely with Prof. [Samuel Drapeau](https://www.samuel-drapeau.info/). I also collaborate with Prof. [Mathieu Laurière](https://mlauriere.github.io/) at NYU Shanghai.
+
+My research interests include reinforcement learning, representation learning, LLM post-training algorithms & data, and fingerprinting. I'm also quite interested in [AI for music](#misc). Feel free to contact me via this [email address](mailto:charliecl0526@gmail.com).
 
 ## Research Interest
 
