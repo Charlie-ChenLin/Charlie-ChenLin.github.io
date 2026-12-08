@@ -55,6 +55,11 @@ ICLR 2026
 
 \* Equal contribution
 
+## Open-Source Projects
+
+**InsightPro-plugins** [[GitHub](https://github.com/liuhanzuo/InsightPro-plugins)]  
+Native plugins connecting Antigravity, Codex, Claude Code, and DeepSeek Harness to the [InsightPro](https://github.com/Einsia/InsightPro) library for evidence-backed scientific ideation.
+
 ## Honors and awards
 
 * 2025
